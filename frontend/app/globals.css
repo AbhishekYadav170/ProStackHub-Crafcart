@@ -301,7 +301,7 @@ img {
 
   background: #fafafa;
 
-  transition: 0.25s ease;
+  transition: 0.3s ease;
 }
 
 .category-card:hover {
@@ -344,7 +344,7 @@ img {
 
   background: #fff;
 
-  transition: 0.25s ease;
+  transition: 0.3s ease;
 }
 
 .product-card:hover {
