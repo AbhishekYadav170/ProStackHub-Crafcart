@@ -92,7 +92,7 @@ img {
   font-size: 14px;
   font-weight: 600;
 
-  transition: 0.3s ease;
+  transition: 0.2s ease;
 }
 
 .nav-links a:hover {
@@ -301,7 +301,7 @@ img {
 
   background: #fafafa;
 
-  transition: 0.3s ease;
+  transition: 0.2s ease;
 }
 
 .category-card:hover {
