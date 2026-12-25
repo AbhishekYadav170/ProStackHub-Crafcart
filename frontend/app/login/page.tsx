@@ -190,7 +190,7 @@ export default function LoginPage() {
                 width: "100%",
                 padding: "13px",
                 border: "1px solid #d4d4d4",
-                borderRadius: "8px",
+                borderRadius: "9px",
                 outline: "none",
                 boxSizing: "border-box",
               }}
