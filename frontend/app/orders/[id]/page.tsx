@@ -399,7 +399,7 @@ export default function OrderDetailsPage() {
             <h2
               style={{
                 margin: "0 0 25px",
-                fontSize: "23px",
+                fontSize: "24px",
               }}
             >
               Ordered Products
